@@ -6,9 +6,9 @@
 
 | Engine Version | Status | Release Date |
 |---------------|--------|--------------|
-| 1.1.0 | ✅ Current | 2026-07-15 |
-| 1.0.0 | ⚠️ Legacy | 2026-07-01 |
-| 2.0.0 | 🔮 Planned | TBD |
+| 2.0.0 | ✅ Current | 2026-07-15 |
+| 1.1.0 | ⚠️ Legacy | 2026-07-15 |
+| 1.0.0 | ❌ End of Life | 2026-07-01 |
 
 ## Plugin Compatibility
 
@@ -16,6 +16,7 @@
 
 | Engine | Plugin Version | Status |
 |--------|---------------|--------|
+| 2.0.0 | 1.0.0 | ✅ Supported |
 | 1.1.0 | 1.0.0 | ✅ Supported |
 | 1.0.0 | 1.0.0 | ⚠️ Partial |
 
@@ -23,32 +24,30 @@
 
 | Engine | Plugin Version | Status |
 |--------|---------------|--------|
-| 1.1.0 | 1.0.0 | 🔮 Planned |
 | 2.0.0 | 1.0.0 | 🔮 Planned |
 
 ### KaTeX Plugin (Planned)
 
 | Engine | Plugin Version | Status |
 |--------|---------------|--------|
-| 1.1.0 | 1.0.0 | 🔮 Planned |
 | 2.0.0 | 1.0.0 | 🔮 Planned |
 
 ## Theme Compatibility
 
 | Engine | Theme Version | Status |
 |--------|--------------|--------|
+| 2.0.0 | 1.0.0 | ✅ Supported |
 | 1.1.0 | 1.0.0 | ✅ Supported |
 | 1.0.0 | 1.0.0 | ✅ Supported |
-| 2.0.0 | 1.0.0 | ⚠️ May need updates |
 
 ## SDK Compatibility
 
 | SDK Component | Engine Version | Status |
 |--------------|---------------|--------|
-| Schema 1.1.0 | 1.1.0 | ✅ Current |
-| Compiler 1.1.0 | 1.1.0 | ✅ Current |
-| Builder 1.1.0 | 1.1.0 | ✅ Current |
-| CLI 1.1.0 | 1.1.0 | ✅ Current |
+| Schema 2.0.0 | 2.0.0 | ✅ Current |
+| Compiler 2.0.0 | 2.0.0 | ✅ Current |
+| Builder 2.0.0 | 2.0.0 | ✅ Current |
+| CLI 2.0.0 | 2.0.0 | ✅ Current |
 
 ## Breaking Changes
 
@@ -60,9 +59,13 @@
 - Added Lifecycle Hooks
 - **No breaking changes**
 
-### Engine 1.1.0 → 2.0.0 (Planned)
+### Engine 1.1.0 → 2.0.0
 
-- TBD
+- Core API frozen
+- Specification published (Plugin v1.0, Theme v1.0)
+- Conformance Kit (47 tests across 8 categories)
+- Full SDK (Schema, Compiler, Builder, CLI)
+- Governance documents
 
 ## Support Policy
 
