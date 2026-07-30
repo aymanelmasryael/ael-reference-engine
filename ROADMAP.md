@@ -2,32 +2,33 @@
 
 > Future plans for the AEL Reference Platform.
 
-## Current Version: 1.1.0
+## Current Version: 2.0.0
 
 **Status:** Stable
 **Released:** 2026-07-15
 
-### Completed
+### Completed (v2.0.0)
 
-- ✅ Core Engine
+- ✅ Core API Frozen
 - ✅ Plugin API
+- ✅ Plugin Specification v1.0
 - ✅ Theme System
+- ✅ Theme Specification v1.0
 - ✅ Event Bus
 - ✅ Lifecycle Hooks
 - ✅ Public API
-- ✅ CLI (11 commands)
+- ✅ CLI (12 commands)
 - ✅ Schema + Validator
 - ✅ Compiler (Markdown → JSON)
 - ✅ Builder (Static Site)
-- ✅ Test Suite
+- ✅ Conformance Kit (47 tests)
 - ✅ Quiz Plugin (Official)
-- ✅ Plugin Specification v1.0
-- ✅ Theme Specification v1.0
 - ✅ Governance
 - ✅ Contributing Guidelines
 - ✅ Security Policy
+- ✅ Registry
 
-## Next Version: 1.2.0
+## Next Version: 2.1.0
 
 **Status:** Planned
 **Target:** TBD
@@ -43,13 +44,6 @@
 - 🔮 Performance Optimization
 
 ## Future Versions
-
-### 2.0.0
-
-- 🔮 Major engine rewrite
-- 🔮 New plugin architecture
-- 🔮 New theme system
-- 🔮 Breaking changes
 
 ### 3.0.0
 
