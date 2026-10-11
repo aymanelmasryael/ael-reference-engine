@@ -80,7 +80,7 @@ html {
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", 'Inter', Roboto, Helvetica, Arial, sans-serif;
   font-size: 15px;
   line-height: 1.6;
   color: var(--text);

@@ -30,3 +30,6 @@ coverage/
 # Lockfiles
 package-lock.json
 yarn.lock
+
+# AEL backup files
+*.aelbak
